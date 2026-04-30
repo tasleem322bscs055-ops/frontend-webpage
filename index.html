@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Elements</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f4f4f4;
+            transition: 0.3s;
+        }
+
+        h1 {
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            background: #333;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .dark-mode {
+            background: #222;
+            color: white;
+        }
+
+        .box {
+            margin: 20px auto;
+            padding: 20px;
+            width: 200px;
+            background: white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Interactive Web Page</h1>
+
+    <!-- Dark Mode Button -->
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+    <!-- Change Text Button -->
+    <button onclick="changeText()">Change Content</button>
+
+    <!-- Content Box -->
+    <div class="box" id="contentBox">
+        Hello User 👋
+    </div>
+
+    <script>
+        // Dark Mode Toggle
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark-mode");
+        }
+
+        // Change Text
+        function changeText() {
+            document.getElementById("contentBox").innerHTML = "Content Updated Successfully 🎉";
+        }
+    </script>
+
+</body>
+</html>
